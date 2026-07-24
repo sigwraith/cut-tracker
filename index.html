@@ -161,27 +161,11 @@
 <script>
 // ============ Program data ============
 const SPLIT = {
-  0: { name: "Upper Push A", tag: "Chest focus / Shoulders / Triceps", rest: false, exercises: [
-    { id: "sun1", name: "DB Flat Bench Press", sets: "4x8-10" },
-    { id: "sun2", name: "Incline DB Press", sets: "4x8-10" },
-    { id: "sun3", name: "DB Chest Fly", sets: "3x12" },
-    { id: "sun4", name: "DB Shoulder Press", sets: "3x10-12" },
-    { id: "sun5", name: "DB Skull Crushers", sets: "3x10-12" },
-    { id: "sun6", name: "DB Overhead Triceps Ext.", sets: "3x12" },
-  ]},
-  1: { name: "Lower A — Quad Focus", tag: "Quads / Calves / Abs", rest: false, exercises: [
-    { id: "mon1", name: "DB Goblet Squat", sets: "4x8-10" },
-    { id: "mon2", name: "DB Front-Loaded Split Squat", sets: "3x10/leg" },
-    { id: "mon3", name: "DB Walking Lunges", sets: "3x12/leg" },
-    { id: "mon4", name: "DB Calf Raise", sets: "4x15-20" },
-    { id: "mon5", name: "Weighted Crunches (DB on chest)", sets: "3x15" },
-    { id: "mon6", name: "Hanging or Lying Leg Raises", sets: "3x12-15" },
-  ]},
-  2: { name: "Active Recovery", tag: "Walk + stretch — take the day off training", rest: true, exercises: [
+  0: { name: "Active Recovery", tag: "Walk + stretch — take the day off training", rest: true, exercises: [
     { id: "tue1", name: "Brisk Walk", sets: "30 min" },
     { id: "tue2", name: "Full Body Stretch", sets: "10-15 min" },
   ]},
-  3: { name: "Upper Push A", tag: "Chest focus / Shoulders / Triceps", rest: false, exercises: [
+  1: { name: "Upper Push A", tag: "Chest focus / Shoulders / Triceps", rest: false, exercises: [
     { id: "wed1", name: "DB Flat Bench Press", sets: "4x8-10" },
     { id: "wed2", name: "Incline DB Press", sets: "4x8-10" },
     { id: "wed3", name: "DB Chest Fly", sets: "3x12" },
@@ -190,7 +174,7 @@ const SPLIT = {
     { id: "wed6", name: "DB Skull Crushers", sets: "3x10-12" },
     { id: "wed7", name: "DB Overhead Triceps Ext.", sets: "3x12" },
   ]},
-  4: { name: "Upper Pull A", tag: "Back focus / Biceps / Rear Delts", rest: false, exercises: [
+  2: { name: "Upper Pull A", tag: "Back focus / Biceps / Rear Delts", rest: false, exercises: [
     { id: "thu1", name: "DB Bent-Over Row", sets: "4x8-10" },
     { id: "thu2", name: "Single-Arm DB Row", sets: "3x10/side" },
     { id: "thu3", name: "DB Reverse Fly", sets: "3x15" },
@@ -198,7 +182,7 @@ const SPLIT = {
     { id: "thu5", name: "DB Bicep Curl", sets: "3x10-12" },
     { id: "thu6", name: "DB Concentration Curl", sets: "3x12/side" },
   ]},
-  5: { name: "Lower B — Posterior Chain", tag: "Glutes / Hamstrings + Abs", rest: false, exercises: [
+  3: { name: "Lower B — Posterior Chain", tag: "Glutes / Hamstrings + Abs", rest: false, exercises: [
     { id: "fri1", name: "DB Romanian Deadlift", sets: "4x8-10" },
     { id: "fri2", name: "DB Bulgarian Split Squat", sets: "3x10/leg" },
     { id: "fri3", name: "DB Stiff-Leg Deadlift", sets: "3x12" },
@@ -207,7 +191,7 @@ const SPLIT = {
     { id: "fri6", name: "Weighted Crunches", sets: "3x15" },
     { id: "fri7", name: "Hanging or Lying Leg Raises", sets: "3x12-15" },
   ]},
-  6: { name: "Upper Push B", tag: "Shoulder focus / Chest / Triceps + Abs", rest: false, exercises: [
+  4: { name: "Upper Push B", tag: "Shoulder focus / Chest / Triceps + Abs", rest: false, exercises: [
     { id: "sat1", name: "DB Seated Shoulder Press", sets: "4x8-10" },
     { id: "sat2", name: "DB Lateral Raise", sets: "4x12-15" },
     { id: "sat3", name: "DB Arnold Press", sets: "3x10" },
@@ -216,7 +200,7 @@ const SPLIT = {
     { id: "sat6", name: "DB Triceps Kickbacks", sets: "3x12/side" },
     { id: "sat7", name: "Plank (weighted if easy)", sets: "3x45-60s" },
   ]},
-  0: { name: "Upper Pull B", tag: "Biceps / Back / Rear Delts + Abs", rest: false, exercises: [
+  5: { name: "Upper Pull B", tag: "Biceps / Back / Rear Delts + Abs", rest: false, exercises: [
     { id: "sun1", name: "Chest-Supported DB Row", sets: "4x10-12" },
     { id: "sun2", name: "DB Pullover", sets: "3x12" },
     { id: "sun3", name: "DB Hammer Curl", sets: "3x10-12" },
@@ -225,7 +209,7 @@ const SPLIT = {
     { id: "sun6", name: "Russian Twists (with DB)", sets: "3x20 total" },
     { id: "sun7", name: "Ab Wheel or DB V-Ups", sets: "3x12" },
   ]},
-  1: { name: "Lower A — Quad Focus", tag: "Quads / Calves + Abs", rest: false, exercises: [
+  6: { name: "Lower A — Quad Focus", tag: "Quads / Calves + Abs", rest: false, exercises: [
     { id: "mon1", name: "DB Goblet Squat", sets: "4x8-10" },
     { id: "mon2", name: "DB Front-Loaded Split Squat", sets: "3x10/leg" },
     { id: "mon3", name: "DB Walking Lunges", sets: "3x12/leg" },

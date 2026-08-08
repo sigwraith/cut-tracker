@@ -160,7 +160,8 @@
 
 <script>
 // ============ Program data ============
-const SPLIT = {
+// Live from July 25 through Aug 8 — kept so those logged days display correctly.
+const SPLIT_LEGACY2 = {
   0: { name: "Active Recovery", tag: "Walk + stretch — take the day off training", rest: true, exercises: [
     { id: "tue1", name: "Brisk Walk", sets: "30 min", muscle: "cardio" },
     { id: "tue2", name: "Full Body Stretch", sets: "10-15 min", muscle: "mobility" },
@@ -282,9 +283,65 @@ const SPLIT_LEGACY = {
   ]},
 };
 const SCHEDULE_SHIFT_DATE = "2026-07-25";
+const SCHEDULE_SHIFT_DATE_2 = "2026-08-09";
+
+// Live from Aug 9 onward — designed so chest, shoulders, back, biceps, triceps, and abs
+// each land around 14-15 sets/week (equal priority). Legs get one lighter maintenance day.
+const SPLIT = {
+  0: { name: "Push A", tag: "Chest focus / Shoulders / Triceps", rest: false, exercises: [
+    { id: "pushA1", name: "DB Flat Bench Press", sets: "4x8-10", muscle: "chest" },
+    { id: "pushA2", name: "Incline DB Press", sets: "4x8-10", muscle: "chest" },
+    { id: "pushA3", name: "DB Chest Fly", sets: "3x12", muscle: "chest" },
+    { id: "pushA4", name: "DB Shoulder Press", sets: "3x10-12", muscle: "shoulders" },
+    { id: "pushA5", name: "DB Overhead Triceps Ext.", sets: "3x12", muscle: "triceps" },
+    { id: "pushA6", name: "DB Skull Crushers", sets: "3x10-12", muscle: "triceps" },
+  ]},
+  1: { name: "Pull A", tag: "Back focus / Biceps / Abs", rest: false, exercises: [
+    { id: "pullA1", name: "DB Bent-Over Row", sets: "4x8-10", muscle: "back" },
+    { id: "pullA2", name: "DB Pullover", sets: "3x12", muscle: "back" },
+    { id: "pullA3", name: "DB Bicep Curl", sets: "3x10-12", muscle: "biceps" },
+    { id: "pullA4", name: "DB Concentration Curl", sets: "3x12/side", muscle: "biceps" },
+    { id: "pullA5", name: "Weighted Crunches", sets: "3x15", muscle: "abs" },
+  ]},
+  2: { name: "Shoulders + Abs", tag: "Dedicated shoulder & core day", rest: false, exercises: [
+    { id: "shabs1", name: "DB Seated Shoulder Press", sets: "4x8-10", muscle: "shoulders" },
+    { id: "shabs2", name: "DB Lateral Raise", sets: "4x12-15", muscle: "shoulders" },
+    { id: "shabs3", name: "DB Front Raise", sets: "3x12", muscle: "shoulders" },
+    { id: "shabs4", name: "Hanging or Lying Leg Raises", sets: "3x12-15", muscle: "abs" },
+    { id: "shabs5", name: "Ab Wheel or DB V-Ups", sets: "3x12", muscle: "abs" },
+    { id: "shabs6", name: "Russian Twists (with DB)", sets: "3x20 total", muscle: "abs" },
+  ]},
+  3: { name: "Rest Day", tag: "Recovery — walk 30min optional", rest: true, exercises: [
+    { id: "rest1", name: "Brisk Walk", sets: "30 min" },
+    { id: "rest2", name: "Full Body Stretch", sets: "10-15 min" },
+  ]},
+  4: { name: "Push B", tag: "Triceps focus / Chest", rest: false, exercises: [
+    { id: "pushB1", name: "DB Floor Press", sets: "3x10-12", muscle: "chest" },
+    { id: "pushB2", name: "DB Close-Grip Floor Press", sets: "3x10-12", muscle: "triceps" },
+    { id: "pushB3", name: "DB Triceps Kickbacks", sets: "3x12/side", muscle: "triceps" },
+    { id: "pushB4", name: "DB Overhead Triceps Ext.", sets: "3x12", muscle: "triceps" },
+  ]},
+  5: { name: "Pull B", tag: "Biceps focus / Back / Abs", rest: false, exercises: [
+    { id: "pullB1", name: "Chest-Supported DB Row", sets: "4x10-12", muscle: "back" },
+    { id: "pullB2", name: "Single-Arm DB Row", sets: "3x10/side", muscle: "back" },
+    { id: "pullB3", name: "DB Hammer Curl", sets: "3x10-12", muscle: "biceps" },
+    { id: "pullB4", name: "DB Reverse Curl", sets: "3x12", muscle: "biceps" },
+    { id: "pullB5", name: "DB Preacher-Style Curl", sets: "3x12", muscle: "biceps" },
+    { id: "pullB6", name: "Plank (weighted if easy)", sets: "3x45-60s", muscle: "abs" },
+  ]},
+  6: { name: "Legs — Maintenance", tag: "Lighter volume — legs deprioritized per your request", rest: false, exercises: [
+    { id: "legs1", name: "DB Goblet Squat", sets: "3x10-12", muscle: "quads" },
+    { id: "legs2", name: "DB Romanian Deadlift", sets: "3x10-12", muscle: "hamstrings" },
+    { id: "legs3", name: "DB Walking Lunges", sets: "2x12/leg", muscle: "quads" },
+    { id: "legs4", name: "DB Loaded Glute Bridge", sets: "2x12-15", muscle: "glutes" },
+    { id: "legs5", name: "DB Calf Raise", sets: "3x15-20", muscle: "calves" },
+  ]},
+};
+
 function planFor(dateKey){
-  const table = dateKey < SCHEDULE_SHIFT_DATE ? SPLIT_LEGACY : SPLIT;
-  return table[dayOfWeek(dateKey)];
+  if (dateKey < SCHEDULE_SHIFT_DATE) return SPLIT_LEGACY[dayOfWeek(dateKey)];
+  if (dateKey < SCHEDULE_SHIFT_DATE_2) return SPLIT_LEGACY2[dayOfWeek(dateKey)];
+  return SPLIT[dayOfWeek(dateKey)];
 }
 
 const MEALS = {

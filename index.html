@@ -162,61 +162,61 @@
 // ============ Program data ============
 const SPLIT = {
   0: { name: "Active Recovery", tag: "Walk + stretch — take the day off training", rest: true, exercises: [
-    { id: "tue1", name: "Brisk Walk", sets: "30 min" },
-    { id: "tue2", name: "Full Body Stretch", sets: "10-15 min" },
+    { id: "tue1", name: "Brisk Walk", sets: "30 min", muscle: "cardio" },
+    { id: "tue2", name: "Full Body Stretch", sets: "10-15 min", muscle: "mobility" },
   ]},
   1: { name: "Upper Push A", tag: "Chest focus / Shoulders / Triceps", rest: false, exercises: [
-    { id: "wed1", name: "DB Flat Bench Press", sets: "4x8-10" },
-    { id: "wed2", name: "Incline DB Press", sets: "4x8-10" },
-    { id: "wed3", name: "DB Chest Fly", sets: "3x12" },
-    { id: "wed4", name: "DB Shoulder Press", sets: "3x10-12" },
-    { id: "wed5", name: "DB Close-Grip Floor Press", sets: "3x10-12" },
-    { id: "wed6", name: "DB Skull Crushers", sets: "3x10-12" },
-    { id: "wed7", name: "DB Overhead Triceps Ext.", sets: "3x12" },
+    { id: "wed1", name: "DB Flat Bench Press", sets: "4x8-10", muscle: "chest" },
+    { id: "wed2", name: "Incline DB Press", sets: "4x8-10", muscle: "chest" },
+    { id: "wed3", name: "DB Chest Fly", sets: "3x12", muscle: "chest" },
+    { id: "wed4", name: "DB Shoulder Press", sets: "3x10-12", muscle: "shoulders" },
+    { id: "wed5", name: "DB Close-Grip Floor Press", sets: "3x10-12", muscle: "triceps" },
+    { id: "wed6", name: "DB Skull Crushers", sets: "3x10-12", muscle: "triceps" },
+    { id: "wed7", name: "DB Overhead Triceps Ext.", sets: "3x12", muscle: "triceps" },
   ]},
   2: { name: "Upper Pull A", tag: "Back focus / Biceps / Rear Delts", rest: false, exercises: [
-    { id: "thu1", name: "DB Bent-Over Row", sets: "4x8-10" },
-    { id: "thu2", name: "Single-Arm DB Row", sets: "3x10/side" },
-    { id: "thu3", name: "DB Reverse Fly", sets: "3x15" },
-    { id: "thu4", name: "DB Shrugs", sets: "4x12-15" },
-    { id: "thu5", name: "DB Bicep Curl", sets: "3x10-12" },
-    { id: "thu6", name: "DB Concentration Curl", sets: "3x12/side" },
+    { id: "thu1", name: "DB Bent-Over Row", sets: "4x8-10", muscle: "back" },
+    { id: "thu2", name: "Single-Arm DB Row", sets: "3x10/side", muscle: "back" },
+    { id: "thu3", name: "DB Reverse Fly", sets: "3x15", muscle: "shoulders" },
+    { id: "thu4", name: "DB Shrugs", sets: "4x12-15", muscle: "back" },
+    { id: "thu5", name: "DB Bicep Curl", sets: "3x10-12", muscle: "biceps" },
+    { id: "thu6", name: "DB Concentration Curl", sets: "3x12/side", muscle: "biceps" },
   ]},
   3: { name: "Lower B — Posterior Chain", tag: "Glutes / Hamstrings + Abs", rest: false, exercises: [
-    { id: "fri1", name: "DB Romanian Deadlift", sets: "4x8-10" },
-    { id: "fri2", name: "DB Bulgarian Split Squat", sets: "3x10/leg" },
-    { id: "fri3", name: "DB Stiff-Leg Deadlift", sets: "3x12" },
-    { id: "fri4", name: "DB Loaded Glute Bridge", sets: "4x12-15" },
-    { id: "fri5", name: "Seated Calf Raise (DB on knees)", sets: "3x15-20" },
-    { id: "fri6", name: "Weighted Crunches", sets: "3x15" },
-    { id: "fri7", name: "Hanging or Lying Leg Raises", sets: "3x12-15" },
+    { id: "fri1", name: "DB Romanian Deadlift", sets: "4x8-10", muscle: "hamstrings" },
+    { id: "fri2", name: "DB Bulgarian Split Squat", sets: "3x10/leg", muscle: "quads" },
+    { id: "fri3", name: "DB Stiff-Leg Deadlift", sets: "3x12", muscle: "hamstrings" },
+    { id: "fri4", name: "DB Loaded Glute Bridge", sets: "4x12-15", muscle: "glutes" },
+    { id: "fri5", name: "Seated Calf Raise (DB on knees)", sets: "3x15-20", muscle: "calves" },
+    { id: "fri6", name: "Weighted Crunches", sets: "3x15", muscle: "abs" },
+    { id: "fri7", name: "Hanging or Lying Leg Raises", sets: "3x12-15", muscle: "abs" },
   ]},
   4: { name: "Upper Push B", tag: "Shoulder focus / Chest / Triceps + Abs", rest: false, exercises: [
-    { id: "sat1", name: "DB Seated Shoulder Press", sets: "4x8-10" },
-    { id: "sat2", name: "DB Lateral Raise", sets: "4x12-15" },
-    { id: "sat3", name: "DB Arnold Press", sets: "3x10" },
-    { id: "sat4", name: "DB Front Raise", sets: "3x12" },
-    { id: "sat5", name: "DB Floor Press", sets: "3x10-12" },
-    { id: "sat6", name: "DB Triceps Kickbacks", sets: "3x12/side" },
-    { id: "sat7", name: "Plank (weighted if easy)", sets: "3x45-60s" },
+    { id: "sat1", name: "DB Seated Shoulder Press", sets: "4x8-10", muscle: "shoulders" },
+    { id: "sat2", name: "DB Lateral Raise", sets: "4x12-15", muscle: "shoulders" },
+    { id: "sat3", name: "DB Arnold Press", sets: "3x10", muscle: "shoulders" },
+    { id: "sat4", name: "DB Front Raise", sets: "3x12", muscle: "shoulders" },
+    { id: "sat5", name: "DB Floor Press", sets: "3x10-12", muscle: "chest" },
+    { id: "sat6", name: "DB Triceps Kickbacks", sets: "3x12/side", muscle: "triceps" },
+    { id: "sat7", name: "Plank (weighted if easy)", sets: "3x45-60s", muscle: "abs" },
   ]},
   5: { name: "Upper Pull B", tag: "Biceps / Back / Rear Delts + Abs", rest: false, exercises: [
-    { id: "sun1", name: "Chest-Supported DB Row", sets: "4x10-12" },
-    { id: "sun2", name: "DB Pullover", sets: "3x12" },
-    { id: "sun3", name: "DB Hammer Curl", sets: "3x10-12" },
-    { id: "sun4", name: "DB Reverse Curl", sets: "3x12" },
-    { id: "sun5", name: "DB Preacher-Style Curl", sets: "3x12" },
-    { id: "sun6", name: "Russian Twists (with DB)", sets: "3x20 total" },
-    { id: "sun7", name: "Ab Wheel or DB V-Ups", sets: "3x12" },
+    { id: "sun1", name: "Chest-Supported DB Row", sets: "4x10-12", muscle: "back" },
+    { id: "sun2", name: "DB Pullover", sets: "3x12", muscle: "back" },
+    { id: "sun3", name: "DB Hammer Curl", sets: "3x10-12", muscle: "biceps" },
+    { id: "sun4", name: "DB Reverse Curl", sets: "3x12", muscle: "biceps" },
+    { id: "sun5", name: "DB Preacher-Style Curl", sets: "3x12", muscle: "biceps" },
+    { id: "sun6", name: "Russian Twists (with DB)", sets: "3x20 total", muscle: "abs" },
+    { id: "sun7", name: "Ab Wheel or DB V-Ups", sets: "3x12", muscle: "abs" },
   ]},
   6: { name: "Lower A — Quad Focus", tag: "Quads / Calves + Abs", rest: false, exercises: [
-    { id: "mon1", name: "DB Goblet Squat", sets: "4x8-10" },
-    { id: "mon2", name: "DB Front-Loaded Split Squat", sets: "3x10/leg" },
-    { id: "mon3", name: "DB Walking Lunges", sets: "3x12/leg" },
-    { id: "mon4", name: "DB Sumo Squat", sets: "3x12" },
-    { id: "mon5", name: "DB Calf Raise", sets: "4x15-20" },
-    { id: "mon6", name: "Weighted Crunches (DB on chest)", sets: "3x15" },
-    { id: "mon7", name: "Hanging or Lying Leg Raises", sets: "3x12-15" },
+    { id: "mon1", name: "DB Goblet Squat", sets: "4x8-10", muscle: "quads" },
+    { id: "mon2", name: "DB Front-Loaded Split Squat", sets: "3x10/leg", muscle: "quads" },
+    { id: "mon3", name: "DB Walking Lunges", sets: "3x12/leg", muscle: "quads" },
+    { id: "mon4", name: "DB Sumo Squat", sets: "3x12", muscle: "quads" },
+    { id: "mon5", name: "DB Calf Raise", sets: "4x15-20", muscle: "calves" },
+    { id: "mon6", name: "Weighted Crunches (DB on chest)", sets: "3x15", muscle: "abs" },
+    { id: "mon7", name: "Hanging or Lying Leg Raises", sets: "3x12-15", muscle: "abs" },
   ]},
 };
 
@@ -224,61 +224,61 @@ const SPLIT = {
 // still display against the exercise set that was actually live when you checked them off.
 const SPLIT_LEGACY = {
   0: { name: "Upper Pull B", tag: "Biceps / Back / Rear Delts + Abs", rest: false, exercises: [
-    { id: "sun1", name: "Chest-Supported DB Row", sets: "4x10-12" },
-    { id: "sun2", name: "DB Pullover", sets: "3x12" },
-    { id: "sun3", name: "DB Hammer Curl", sets: "3x10-12" },
-    { id: "sun4", name: "DB Reverse Curl", sets: "3x12" },
-    { id: "sun5", name: "DB Preacher-Style Curl", sets: "3x12" },
-    { id: "sun6", name: "Russian Twists (with DB)", sets: "3x20 total" },
-    { id: "sun7", name: "Ab Wheel or DB V-Ups", sets: "3x12" },
+    { id: "sun1", name: "Chest-Supported DB Row", sets: "4x10-12", muscle: "back" },
+    { id: "sun2", name: "DB Pullover", sets: "3x12", muscle: "back" },
+    { id: "sun3", name: "DB Hammer Curl", sets: "3x10-12", muscle: "biceps" },
+    { id: "sun4", name: "DB Reverse Curl", sets: "3x12", muscle: "biceps" },
+    { id: "sun5", name: "DB Preacher-Style Curl", sets: "3x12", muscle: "biceps" },
+    { id: "sun6", name: "Russian Twists (with DB)", sets: "3x20 total", muscle: "abs" },
+    { id: "sun7", name: "Ab Wheel or DB V-Ups", sets: "3x12", muscle: "abs" },
   ]},
   1: { name: "Lower A — Quad Focus", tag: "Quads / Calves + Abs", rest: false, exercises: [
-    { id: "mon1", name: "DB Goblet Squat", sets: "4x8-10" },
-    { id: "mon2", name: "DB Front-Loaded Split Squat", sets: "3x10/leg" },
-    { id: "mon3", name: "DB Walking Lunges", sets: "3x12/leg" },
-    { id: "mon4", name: "DB Sumo Squat", sets: "3x12" },
-    { id: "mon5", name: "DB Calf Raise", sets: "4x15-20" },
-    { id: "mon6", name: "Weighted Crunches (DB on chest)", sets: "3x15" },
-    { id: "mon7", name: "Hanging or Lying Leg Raises", sets: "3x12-15" },
+    { id: "mon1", name: "DB Goblet Squat", sets: "4x8-10", muscle: "quads" },
+    { id: "mon2", name: "DB Front-Loaded Split Squat", sets: "3x10/leg", muscle: "quads" },
+    { id: "mon3", name: "DB Walking Lunges", sets: "3x12/leg", muscle: "quads" },
+    { id: "mon4", name: "DB Sumo Squat", sets: "3x12", muscle: "quads" },
+    { id: "mon5", name: "DB Calf Raise", sets: "4x15-20", muscle: "calves" },
+    { id: "mon6", name: "Weighted Crunches (DB on chest)", sets: "3x15", muscle: "abs" },
+    { id: "mon7", name: "Hanging or Lying Leg Raises", sets: "3x12-15", muscle: "abs" },
   ]},
   2: { name: "Active Recovery", tag: "Walk + stretch — take the day off training", rest: true, exercises: [
-    { id: "tue1", name: "Brisk Walk", sets: "30 min" },
-    { id: "tue2", name: "Full Body Stretch", sets: "10-15 min" },
+    { id: "tue1", name: "Brisk Walk", sets: "30 min", muscle: "cardio" },
+    { id: "tue2", name: "Full Body Stretch", sets: "10-15 min", muscle: "mobility" },
   ]},
   3: { name: "Upper Push A", tag: "Chest focus / Shoulders / Triceps", rest: false, exercises: [
-    { id: "wed1", name: "DB Flat Bench Press", sets: "4x8-10" },
-    { id: "wed2", name: "Incline DB Press", sets: "4x8-10" },
-    { id: "wed3", name: "DB Chest Fly", sets: "3x12" },
-    { id: "wed4", name: "DB Shoulder Press", sets: "3x10-12" },
-    { id: "wed5", name: "DB Close-Grip Floor Press", sets: "3x10-12" },
-    { id: "wed6", name: "DB Skull Crushers", sets: "3x10-12" },
-    { id: "wed7", name: "DB Overhead Triceps Ext.", sets: "3x12" },
+    { id: "wed1", name: "DB Flat Bench Press", sets: "4x8-10", muscle: "chest" },
+    { id: "wed2", name: "Incline DB Press", sets: "4x8-10", muscle: "chest" },
+    { id: "wed3", name: "DB Chest Fly", sets: "3x12", muscle: "chest" },
+    { id: "wed4", name: "DB Shoulder Press", sets: "3x10-12", muscle: "shoulders" },
+    { id: "wed5", name: "DB Close-Grip Floor Press", sets: "3x10-12", muscle: "triceps" },
+    { id: "wed6", name: "DB Skull Crushers", sets: "3x10-12", muscle: "triceps" },
+    { id: "wed7", name: "DB Overhead Triceps Ext.", sets: "3x12", muscle: "triceps" },
   ]},
   4: { name: "Upper Pull A", tag: "Back focus / Biceps / Rear Delts", rest: false, exercises: [
-    { id: "thu1", name: "DB Bent-Over Row", sets: "4x8-10" },
-    { id: "thu2", name: "Single-Arm DB Row", sets: "3x10/side" },
-    { id: "thu3", name: "DB Reverse Fly", sets: "3x15" },
-    { id: "thu4", name: "DB Shrugs", sets: "4x12-15" },
-    { id: "thu5", name: "DB Bicep Curl", sets: "3x10-12" },
-    { id: "thu6", name: "DB Concentration Curl", sets: "3x12/side" },
+    { id: "thu1", name: "DB Bent-Over Row", sets: "4x8-10", muscle: "back" },
+    { id: "thu2", name: "Single-Arm DB Row", sets: "3x10/side", muscle: "back" },
+    { id: "thu3", name: "DB Reverse Fly", sets: "3x15", muscle: "shoulders" },
+    { id: "thu4", name: "DB Shrugs", sets: "4x12-15", muscle: "back" },
+    { id: "thu5", name: "DB Bicep Curl", sets: "3x10-12", muscle: "biceps" },
+    { id: "thu6", name: "DB Concentration Curl", sets: "3x12/side", muscle: "biceps" },
   ]},
   5: { name: "Lower B — Posterior Chain", tag: "Glutes / Hamstrings + Abs", rest: false, exercises: [
-    { id: "fri1", name: "DB Romanian Deadlift", sets: "4x8-10" },
-    { id: "fri2", name: "DB Bulgarian Split Squat", sets: "3x10/leg" },
-    { id: "fri3", name: "DB Stiff-Leg Deadlift", sets: "3x12" },
-    { id: "fri4", name: "DB Loaded Glute Bridge", sets: "4x12-15" },
-    { id: "fri5", name: "Seated Calf Raise (DB on knees)", sets: "3x15-20" },
-    { id: "fri6", name: "Weighted Crunches", sets: "3x15" },
-    { id: "fri7", name: "Hanging or Lying Leg Raises", sets: "3x12-15" },
+    { id: "fri1", name: "DB Romanian Deadlift", sets: "4x8-10", muscle: "hamstrings" },
+    { id: "fri2", name: "DB Bulgarian Split Squat", sets: "3x10/leg", muscle: "quads" },
+    { id: "fri3", name: "DB Stiff-Leg Deadlift", sets: "3x12", muscle: "hamstrings" },
+    { id: "fri4", name: "DB Loaded Glute Bridge", sets: "4x12-15", muscle: "glutes" },
+    { id: "fri5", name: "Seated Calf Raise (DB on knees)", sets: "3x15-20", muscle: "calves" },
+    { id: "fri6", name: "Weighted Crunches", sets: "3x15", muscle: "abs" },
+    { id: "fri7", name: "Hanging or Lying Leg Raises", sets: "3x12-15", muscle: "abs" },
   ]},
   6: { name: "Upper Push B", tag: "Shoulder focus / Chest / Triceps + Abs", rest: false, exercises: [
-    { id: "sat1", name: "DB Seated Shoulder Press", sets: "4x8-10" },
-    { id: "sat2", name: "DB Lateral Raise", sets: "4x12-15" },
-    { id: "sat3", name: "DB Arnold Press", sets: "3x10" },
-    { id: "sat4", name: "DB Front Raise", sets: "3x12" },
-    { id: "sat5", name: "DB Floor Press", sets: "3x10-12" },
-    { id: "sat6", name: "DB Triceps Kickbacks", sets: "3x12/side" },
-    { id: "sat7", name: "Plank (weighted if easy)", sets: "3x45-60s" },
+    { id: "sat1", name: "DB Seated Shoulder Press", sets: "4x8-10", muscle: "shoulders" },
+    { id: "sat2", name: "DB Lateral Raise", sets: "4x12-15", muscle: "shoulders" },
+    { id: "sat3", name: "DB Arnold Press", sets: "3x10", muscle: "shoulders" },
+    { id: "sat4", name: "DB Front Raise", sets: "3x12", muscle: "shoulders" },
+    { id: "sat5", name: "DB Floor Press", sets: "3x10-12", muscle: "chest" },
+    { id: "sat6", name: "DB Triceps Kickbacks", sets: "3x12/side", muscle: "triceps" },
+    { id: "sat7", name: "Plank (weighted if easy)", sets: "3x45-60s", muscle: "abs" },
   ]},
 };
 const SCHEDULE_SHIFT_DATE = "2026-07-25";
@@ -755,6 +755,38 @@ function render(){
         <span class="legend-sq" style="background:#E8492A"></span>
         <span>more</span>
       </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title" style="margin-bottom:6px">${ICON.dumbbell('#E8492A')} MUSCLE FOCUS</div>
+      <div class="card-tag" style="margin-bottom:11px">Total sets actually completed per muscle group, from everything you've checked off so far.</div>
+      ${(() => {
+        const volume = {};
+        Object.entries(state.logs).forEach(([dateKey, log]) => {
+          const plan = planFor(dateKey);
+          if (!plan || plan.rest) return;
+          plan.exercises.forEach(ex => {
+            if (!log.exercises || !log.exercises[ex.id]) return;
+            if (!ex.muscle || ex.muscle === 'cardio' || ex.muscle === 'mobility') return;
+            const m = ex.sets.match(/^(\d+)x/);
+            const setCount = m ? parseInt(m[1]) : 1;
+            volume[ex.muscle] = (volume[ex.muscle] || 0) + setCount;
+          });
+        });
+        const entries = Object.entries(volume).sort((a,b) => b[1]-a[1]);
+        if (!entries.length) return `<div class="empty-note">No completed workouts logged yet — check off some exercises and this'll fill in.</div>`;
+        const max = entries[0][1];
+        return entries.map(([muscle, sets]) => `
+          <div style="margin-bottom:9px">
+            <div style="display:flex;justify-content:space-between;font-size:0.8rem;margin-bottom:4px">
+              <span style="text-transform:capitalize;font-weight:700">${muscle}</span>
+              <span class="mono" style="color:var(--slate)">${sets} sets</span>
+            </div>
+            <div class="progress-linear" style="height:7px">
+              <div class="progress-fill-linear" style="width:${(sets/max)*100}%"></div>
+            </div>
+          </div>`).join('');
+      })()}
     </div>
 
     <div class="card">
